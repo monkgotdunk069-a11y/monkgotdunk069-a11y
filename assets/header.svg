@@ -47,7 +47,7 @@
         50%, 100% { opacity: 0; }
       }
       @media (prefers-reduced-motion: reduce) {
-        text { animation: none !important; opacity: 1 !important; }
+        text { animation: none !important; }
       }
     </style>
   </defs>
