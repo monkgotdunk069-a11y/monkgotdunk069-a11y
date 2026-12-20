@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="106" viewBox="0 0 880 106" role="img" aria-label="Animated profile footer wave">
   <defs>
     <linearGradient id="footerWaveA" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2d4a5c" />
-      <stop offset="50%" stop-color="#22594c" />
-      <stop offset="100%" stop-color="#2d4a5c" />
+      <stop offset="0%" stop-color="#20396F" />
+      <stop offset="50%" stop-color="#3157B7" />
+      <stop offset="100%" stop-color="#20396F" />
     </linearGradient>
     <clipPath id="footerClip">
       <rect x="0.5" y="0.5" width="879" height="105" rx="12" />
@@ -17,7 +17,7 @@
                 M0 44 Q220 74 440 42 T880 58 L880 106 L0 106 Z;
                 M0 54 Q220 20 440 54 T880 50 L880 106 L0 106 Z" />
     </path>
-    <path d="M0 68 Q220 90 440 62 T880 72 L880 106 L0 106 Z" fill="#4cc3a6" opacity="0.22">
+    <path d="M0 68 Q220 90 440 62 T880 72 L880 106 L0 106 Z" fill="#4169E1" opacity="0.22">
       <animate attributeName="d" dur="6.8s" repeatCount="indefinite"
         values="M0 68 Q220 90 440 62 T880 72 L880 106 L0 106 Z;
                 M0 74 Q220 46 440 72 T880 58 L880 106 L0 106 Z;

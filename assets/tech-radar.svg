@@ -60,52 +60,52 @@
       </g>
   
       <g>
-        <circle cx="548" cy="74" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="548" cy="74" r="3" fill="#4169E1" opacity="0.85" />
         <text x="560" y="78" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Python</text>
       </g>
 
       <g>
-        <circle cx="696" cy="74" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="696" cy="74" r="3" fill="#4169E1" opacity="0.85" />
         <text x="708" y="78" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Jupyter</text>
       </g>
 
       <g>
-        <circle cx="548" cy="108" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="548" cy="108" r="3" fill="#4169E1" opacity="0.85" />
         <text x="560" y="112" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">PyTorch</text>
       </g>
 
       <g>
-        <circle cx="696" cy="108" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="696" cy="108" r="3" fill="#4169E1" opacity="0.85" />
         <text x="708" y="112" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Scikit-learn</text>
       </g>
 
       <g>
-        <circle cx="548" cy="142" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="548" cy="142" r="3" fill="#4169E1" opacity="0.85" />
         <text x="560" y="146" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">LangChain</text>
       </g>
 
       <g>
-        <circle cx="696" cy="142" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="696" cy="142" r="3" fill="#4169E1" opacity="0.85" />
         <text x="708" y="146" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">JavaScript</text>
       </g>
 
       <g>
-        <circle cx="548" cy="176" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="548" cy="176" r="3" fill="#4169E1" opacity="0.85" />
         <text x="560" y="180" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">R</text>
       </g>
 
       <g>
-        <circle cx="696" cy="176" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="696" cy="176" r="3" fill="#4169E1" opacity="0.85" />
         <text x="708" y="180" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Java</text>
       </g>
 
       <g>
-        <circle cx="548" cy="210" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="548" cy="210" r="3" fill="#4169E1" opacity="0.85" />
         <text x="560" y="214" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Jenkins</text>
       </g>
 
       <g>
-        <circle cx="696" cy="210" r="3" fill="#4cc3a6" opacity="0.85" />
+        <circle cx="696" cy="210" r="3" fill="#4169E1" opacity="0.85" />
         <text x="708" y="214" fill="#e6edf3" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12">Vercel</text>
       </g>
 </svg>
